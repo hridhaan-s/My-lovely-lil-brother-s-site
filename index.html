@@ -1632,6 +1632,49 @@
 
     </footer>
 
+<!-- POPUP 1: STORE -->
+
+<dialog id="popup1">
+    <h2>Explore My Store!</h2>
+    <p>Looking for something interesting? Visit The Ritvik Collection and explore my books and creations!</p>
+
+    <a href="https://ritvik.tech/#my-store">
+        Visit My Store
+    </a>
+
+    <button onclick="nextPopup(1)">Continue</button>
+</dialog>
+
+
+<!-- POPUP 2: YOUTUBE -->
+
+<dialog id="popup2">
+    <h2>Check Out My YouTube Channel!</h2>
+    <p>Welcome to Ritvik Labs! Explore technology, exciting projects and creative experiments.</p>
+
+    <p>Make sure to Like, Share and Subscribe!</p>
+
+    <a href="https://www.youtube.com/@RitvikLabs" target="_blank">
+        Visit My YouTube Channel
+    </a>
+
+    <button onclick="nextPopup(2)">Explore Website</button>
+</dialog>
+
+<script>
+function nextPopup(current) {
+    document.getElementById('popup' + current).close();
+
+    if (current === 1) {
+        document.getElementById('popup2').showModal();
+    }
+}
+
+window.addEventListener('load', function() {
+    document.getElementById('popup1').showModal();
+});
+</script>
+
 </body>
     
 <!-- Floating Home Button -->
