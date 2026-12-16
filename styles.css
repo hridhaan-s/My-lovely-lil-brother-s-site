@@ -198,6 +198,7 @@ main > section {
         border-color 0.3s ease;
 }
 
+
 /* Alternating accent colours */
 
 .glance-card:nth-of-type(4n + 1) {
@@ -505,46 +506,84 @@ footer p {
     color: #D35436;
 }
 
-dialog {
-    background: #111;
-    color: white;
-    border: 1px solid #D4AF37;
-    border-radius: 16px;
-    padding: 35px;
-    width: 350px;
-    max-width: 80%;
-    text-align: center;
+nav {
+    background-color: #ffc400;
+}
+.glance-card-2 {
+    background-color: #ffdd00;
+    color: rgb(15, 1, 1);
+    padding: 20px;
+    border-radius: 12px;
 }
 
-dialog::backdrop {
-    background: rgba(0,0,0,0.85);
+
+/* PROMOTIONAL GLANCE SECTION */
+
+.promo-glance {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 35px auto;
 }
 
-dialog h2 {
-    color: #D4AF37;
+.promo-card {
+    padding: 28px;
+    border-radius: 20px;
+    background: #171717;
+    color: #ffffff;
+    border: 1px solid #333333;
+    transition: all 0.3s ease;
 }
 
-dialog p {
-    color: #ccc;
-    line-height: 1.6;
+.promo-card:hover {
+    transform: translateY(-5px);
+    border-color: #d4af37;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.12);
 }
 
-dialog a {
+.promo-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #d4af37;
+}
+
+.promo-card h3 {
+    font-size: 22px;
+    margin: 0 0 10px;
+    font-weight: 700;
+}
+
+.promo-card p {
+    color: #bdbdbd;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.promo-card a {
     display: inline-block;
-    background: #D4AF37;
-    color: black;
+    color: #d4af37;
     text-decoration: none;
-    padding: 12px 18px;
-    border-radius: 6px;
-    margin: 10px 5px;
+    font-weight: 600;
+    transition: 0.3s ease;
 }
 
-dialog button {
-    background: transparent;
-    color: white;
-    border: 1px solid #D4AF37;
-    padding: 12px 18px;
-    border-radius: 6px;
-    cursor: pointer;
-    margin: 10px 5px;
+.promo-card a:hover {
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .promo-glance {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin: 25px 15px;
+    }
+
+    .promo-card {
+        padding: 22px;
+    }
 }
